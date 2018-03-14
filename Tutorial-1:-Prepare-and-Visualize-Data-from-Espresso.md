@@ -1,3 +1,16 @@
+## Dependencies
+
+## Step Breakdown
+
+### Import Libraries
+
+### Run Calculation
+
+### Generate data
+
+### Process and Save to csv file
+
+## Full Script
 ```
 from ase import io
 from ase.parallel import paropen as open #ensures that open works in parallel environment
