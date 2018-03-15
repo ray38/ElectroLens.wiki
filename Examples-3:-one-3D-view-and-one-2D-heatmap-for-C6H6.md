@@ -34,9 +34,11 @@ Note that for 2D heatmaps, we must define the values of x and y, and their corre
 
 ## View
 after loading the setup file, you should see
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_1.JPG)
 
 ## Things you could try:
 * Selecting points on the Heatmap, and see the corresponding points in the 3D view
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_2.JPG)
 
 * Adding new 2D plots on the fly (simply press "+" on the keyboard)
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_3.JPG)
