@@ -1,8 +1,34 @@
 ## Data
-
-
+Again we are using Benzene as the sample system. The data file is: "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv"
 
 ## View Setup File
+For view setup, the only difference between the setup file of this example than that of example 1 is that we are adding a `2DHeatmap` entry to the `views` list, as shown below:
+```
+{
+	"views": [
+		{
+			"viewType": "3DView",
+			"moleculeName": "C6H6",
+			"dataFilename": "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
+			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
+			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
+		},
+		{
+			"viewType": "2DHeatmap",
+			"plotX": "gamma",
+			"plotY": "epxc",
+			"plotXTransform": "linear",
+			"plotYTransform": "linear"
+		}
+	],
+
+	"plotSetup" : {
+		"propertyList": ["rho","gamma","epxc","deriv1","deriv2"],
+		"pointcloudDensity": "rho",
+		"densityCutoff": 1e-5
+	}
+}
+```
 
 
 
