@@ -1,7 +1,65 @@
 ## Data
+As in example 2, we are using CO2 and H2O as the sample systems.
+
+The data files are "Examples/data/CO2_B3LYP_0_0_0_all_descriptors.csv" and "Examples/data/H2O_B3LYP_0_0_0_all_descriptors.csv"
 
 
 ## View Setup File
+Simply adding more object to the "views" list
+```
+{
+	"views": [
+		{
+			"viewType": "3DView",
+			"moleculeName": "CO2",
+			"dataFilename": "Examples/data/CO2_B3LYP_0_0_0_all_descriptors.csv",
+			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
+			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
+		},
+		{
+			"viewType": "3DView",
+			"moleculeName": "H2O",
+			"dataFilename": "Examples/data/H2O_B3LYP_0_0_0_all_descriptors.csv",
+			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
+			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
+		},
+		{
+			"viewType": "2DHeatmap",
+			"plotX": "gamma",
+			"plotY": "epxc",
+			"plotXTransform": "linear",
+			"plotYTransform": "linear"
+		},
+		{
+			"viewType": "2DHeatmap",
+			"plotX": "rho",
+			"plotY": "epxc",
+			"plotXTransform": "linear",
+			"plotYTransform": "linear"
+		},				
+		{
+			"viewType": "2DHeatmap",
+			"plotX": "gamma",
+			"plotY": "epxc",
+			"plotXTransform": "linear",
+			"plotYTransform": "neglog10"
+		},
+		{
+			"viewType": "2DHeatmap",
+			"plotX": "rho",
+			"plotY": "epxc",
+			"plotXTransform": "log10",
+			"plotYTransform": "neglog10"
+		}
+	],
+
+	"plotSetup" : {
+		"propertyList": ["rho","gamma","epxc","deriv1","deriv2"],
+		"pointcloudDensity": "rho",
+		"densityCutoff": 1e-3
+	}
+}
+```
 
 
 ## View
