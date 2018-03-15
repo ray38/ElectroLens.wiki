@@ -46,4 +46,4 @@ after loading the setup file, you should see
 
 ## Things you could try
 * Fullscreen the active view, by clicking the fullscreen botton, or simply press 'f'
-![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_2.JPG)
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_2_2.JPG)
