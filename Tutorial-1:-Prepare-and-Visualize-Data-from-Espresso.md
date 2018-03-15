@@ -1,3 +1,5 @@
+# Prepare Data
+
 ## Dependencies
 
 ## Step Breakdown
@@ -102,3 +104,6 @@ with open('pot.csv', "wb") as f:
    writer.writerows(dv)
 
 ```
+
+
+# View Setup
