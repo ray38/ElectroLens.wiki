@@ -203,5 +203,3 @@ with open('pot.csv', "wb") as f:
 
 ```
 
-
-# View Setup
