@@ -32,10 +32,11 @@ For view setup, the only difference between the setup file of this example than 
 
 
 
-## view
+## View
+after loading the setup file, you should see
+
+## Things you could try:
+* Selecting points on the Heatmap, and see the corresponding points in the 3D view
 
 
-## Selection
-
-
-## Useful features
+* Adding new 2D plots on the fly
