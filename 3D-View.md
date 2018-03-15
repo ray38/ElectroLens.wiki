@@ -5,7 +5,7 @@ As one can see from the screen shot above, 3D View consists 3 parts, the main vi
 you could zoom, rotate and pan the view as much as you like to get the best view
 
 ## option box
-Where we change the settings of the 3D view
+Change the settings of the 3D view
 
 ### Color Basis
 The property of which the color code is based on. the default is the density itself, but you can change to any other descriptor you like, as long as it's listed in the view setup file
