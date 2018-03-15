@@ -5,6 +5,7 @@
 * [View Setup File](https://github.com/ray38/electron_visualization/wiki/View-Setup-File)
 * [3D View](https://github.com/ray38/electron_visualization/wiki/3D-View)
 * [2D Heatmap](https://github.com/ray38/electron_visualization/wiki/2D-Heatmap)
+* [Multiple Views](https://github.com/ray38/electron_visualization/wiki/Multiple-Views)
 * [Shortcuts and Tips](https://github.com/ray38/electron_visualization/wiki/Shortcuts)
 
 
