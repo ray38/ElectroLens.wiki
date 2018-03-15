@@ -61,8 +61,54 @@ energy = atoms.get_potential_energy() #this is the potential energy of the elect
 
 
 ### Generate data
+Then we can extract the charge density minus atomic charges as a numpy array, as save it for later process
+```
+outie = calc.extract_density_minus_atomic()
+dump(outie,open('pot.pckl','w'))
+
+atoms.write('converged_slab.traj')
+
+p,basis,both = outie
+
+non_neg = dc(both)
+```
 
 ### Process and Save to csv file
+Finally we can process the data and save to the desired csv format:
+```
+grid = np.shape(both)
+dv = np.zeros([np.prod(grid),4])
+i_ind = grid[0]
+j_ind = grid[1]
+k_ind = grid[2]
+
+n=0
+for i in range(grid[0]):
+    for j in range(grid[1]):
+        for k in range(grid[2]):
+            x,y,z = basis.dot(np.array([(i/i_ind),(j/j_ind),(k/k_ind)]))
+            dv[n,0] = x
+            dv[n,1] = y
+            dv[n,2] = z
+            dv[n,3] = abs(both[i,j,k])
+            n=n+1
+
+
+with open('pot.csv', "wb") as f:
+   writer = csv.writer(f)
+   writer.writerow(['x','y','z','rho','difference'])
+   writer.writerows(dv)
+
+```
+
+The resulting 'pot.csv' file looks like:
+```
+x,y,z,rho,difference
+0.0,0.0,0.0,1.0705999999999999e-07,1.1096000000000014e-07
+0.0,0.0,0.092826372693726941,3.7915999999999998e-06,1.0099999999999978e-07
+0.0,0.0,0.18565274538745388,9.5504000000000001e-07,1.0487199999999992e-07
+0.0,0.0,0.27847911808118081,2.0144000000000001e-06,5.7330000000000091e-08
+```
 
 ## Full Script
 ```
