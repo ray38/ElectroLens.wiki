@@ -44,6 +44,6 @@ Note that the 5 entries "viewType", "moleculeName", "dataFilename", "gridSpacing
 open ElectroLens, click the button "Choose File", and load the view setup file.
 after couple seconds, you should see this
 ![](https://github.com/ray38/electron_visualization/blob/devel-0.2/screenshots/example_1_1.JPG)
-
+Now you can plan with the options and customize your view!
 
 
