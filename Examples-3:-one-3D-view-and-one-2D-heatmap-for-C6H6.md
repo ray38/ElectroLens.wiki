@@ -40,8 +40,9 @@ after loading the setup file, you should see
 * Selecting points on the Heatmap, and see the corresponding points in the 3D view
 ![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_2.JPG)
 
-** Change the X, Y axis and the resolution of the heatmap
+* Change the X, Y axis and the resolution of the heatmap
 ![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_3.JPG)
+Note that you need to click the "replotHeatmap" button for the changes to take place
 
 * Adding new 2D plots on the fly (simply press "+" on the keyboard)
 ![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_3_4.JPG)
