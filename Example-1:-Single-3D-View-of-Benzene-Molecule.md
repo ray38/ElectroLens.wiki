@@ -44,18 +44,20 @@ Since we are not interested in descriptor "ad0p2", we can simply not include tha
 ## View
 open ElectroLens, click the button "Choose File", and load the view setup file.
 after couple seconds, you should see this
-![](https://github.com/ray38/electron_visualization/blob/devel-0.2/screenshots/example_1_1.JPG)
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_1.JPG)
 Now you can plan with the options and customize your view!
 
 ## Things you ckould try
 * Change the property base for color coding
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_2.JPG)
 * Change the color scheme 
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_3.JPG)
 * Play with the point cloud setup
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_4.JPG)
 * Animate
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_5.JPG)
+try it yourself for the effect!
 * turn on Periodic Boundary Conditions (PBC)
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_1_6.JPG)
 
 
