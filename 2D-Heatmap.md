@@ -2,8 +2,10 @@
 
 As one can see from above, 2D Heatmaps consist three parts: the main plot, option box on the top-left corner, and color legend.
 
+You can select specific point or points on the heatmap to highlight the corresponding region of the systems in 3D views
+
 ## Main View
-you could zoom, rotate and pan the view as much as you like to get the best view.
+You could zoom, rotate and pan the view as much as you like to get the best view.
 
 There is also tooltip showing the detailed information about a specific point when hover over it.
 
