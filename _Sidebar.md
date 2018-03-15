@@ -1,5 +1,12 @@
 **Wiki**
 * [Home](https://github.com/ray38/electron_visualization/wiki)
+* [Installation](https://github.com/ray38/electron_visualization/wiki/Installation)
+* [Data File](https://github.com/ray38/electron_visualization/wiki/Data-File)
+* [View Setup File](https://github.com/ray38/electron_visualization/wiki/View-Setup-File)
+* [3D View](https://github.com/ray38/electron_visualization/wiki/3D-View)
+* [2D Heatmap](https://github.com/ray38/electron_visualization/wiki/2D-Heatmap)
+* [Shortcuts and Tips](https://github.com/ray38/electron_visualization/wiki/Shortcuts)
+
 
 **Examples**
 * [Example 1: Single 3D View](https://github.com/ray38/electron_visualization/wiki/Example-1:-Single-3D-View-of-Benzene-Molecule)
