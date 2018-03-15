@@ -64,3 +64,4 @@ Simply adding more object to the "views" list
 
 ## View
 after loading the setup file, you should see
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/example_4_1.JPG)
