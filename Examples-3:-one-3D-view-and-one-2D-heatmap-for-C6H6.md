@@ -29,7 +29,7 @@ For view setup, the only difference between the setup file of this example than 
 	}
 }
 ```
-
+Note that for 2D heatmaps, we must define the values of x and y, and their corresponding transformation. "linear" here means not transformation applied
 
 
 ## View
