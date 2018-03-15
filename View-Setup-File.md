@@ -57,3 +57,8 @@ there are currently 3 possible transformations:
  3. log10(-1*): basically log10(-1*x), comes handy when viewing energy density
 
 ## plotSetup
+there are 3 hyper parameters needed to be specified
+
+* propertyList: list of columns or properties you would like to visualize. columns not listed will be ignored when ElectroLens loading the data file.
+* pointcloudDensity: the name of the density column. the density of points of the pointclound at each point in space will base on this column or property
+* densityCutoff: in consideration of performance, rows with density below this cutoff will be ignored 
