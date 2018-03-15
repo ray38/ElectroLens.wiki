@@ -1,4 +1,4 @@
-
+![](https://github.com/ray38/ElectroLens/blob/master/screenshots/3DView.JPG)
 As one can see from the screen shot above, 3D View consists 3 parts, the main view, the option box on the top left corner, and a legend for the color scale.
 
 ## Main view
