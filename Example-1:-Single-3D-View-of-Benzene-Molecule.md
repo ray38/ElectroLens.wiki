@@ -39,11 +39,23 @@ since we would like a single 3D view, the list has only one object.
 Note that the 5 entries "viewType", "moleculeName", "dataFilename", "gridSpacing" and "systemDimension" are essential to specify a 3D view.
 
 "plotSetup" is an object specifing the hyper-parameters of the plots.
+Since we are not interested in descriptor "ad0p2", we can simply not include that in "propertyList"
 
 ## View
 open ElectroLens, click the button "Choose File", and load the view setup file.
 after couple seconds, you should see this
 ![](https://github.com/ray38/electron_visualization/blob/devel-0.2/screenshots/example_1_1.JPG)
 Now you can plan with the options and customize your view!
+
+## Things you ckould try
+* Change the property base for color coding
+
+* Change the color scheme 
+
+* Play with the point cloud setup
+
+* Animate
+
+* turn on Periodic Boundary Conditions (PBC)
 
 
