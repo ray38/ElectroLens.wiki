@@ -8,7 +8,7 @@ x,y,z,rho,gamma,epxc,ad0p2,deriv1,deriv2
 ......
 ```
 where x,y,z are the coordinates, rho is electronic density, epxc is energy density, deriv1, deriv2 are the 1st and 2nd derivative, and ad0p2 is a redundant descriptor.
-it's a 10A * 10A * 10A system with 0.1A grid spacing in each dimension. Therefore there are 1,000,000 entries in total.
+it's a 10A * 10A * 10A system with 0.1A grid spacing in each dimension. Therefore there are 1,000,000 rows in total.
 
 Note that x, y, z and a density column are essential for a data file
 
