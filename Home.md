@@ -1,1 +1,1 @@
-Welcome to the electron_visualization wiki!
+Welcome to the ElectroLens wiki!
