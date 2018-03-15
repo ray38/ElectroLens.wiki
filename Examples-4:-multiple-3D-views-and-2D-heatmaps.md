@@ -63,9 +63,4 @@ Simply adding more object to the "views" list
 
 
 ## View
-
-
-## Selection
-
-
-## Useful Features
+after loading the setup file, you should see
