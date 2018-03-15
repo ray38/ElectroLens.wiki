@@ -30,6 +30,6 @@ Detailed control of the point cloud. Please try tweak with all of them yourself,
 * x slider: look at the system slice by slice in x-axis
 
 ### Detailed control
-*Control the setup, position of the legend
-*change the background color
+* Control the setup, position of the legend
+* change the background color
 
