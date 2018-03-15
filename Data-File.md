@@ -1,7 +1,7 @@
 Data file refers to the electronic environment data file that contains all the information of a system you would like to visualize.
 Note that ElectroLens assume the data points are on a uniform 3D grid, but the grid spacing of different dimensions are not required to be the same 
 
-Currently ElectroLens supports only .csv files
+**Currently ElectroLens supports only .csv files**
 
 the number of columns or rows are not limited, you can include as many as you like (please be aware of possible long loading time for large file). However, it must have the following columns: x, y, z, density*
 x, y, z correspond to the spatial coordinates of the point. The name of the columns must not be changed.
