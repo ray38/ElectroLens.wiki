@@ -50,6 +50,7 @@ for each 2D heatmap the user would also need to specify 5 things
 * plotY: property on the y axis
 * plotXTransform: transformation of x
 * plotYTransform: transformation of y
+
 there are currently 3 possible transformations:
  1. linear: no transformation
  2. log10: log 10 of the data
