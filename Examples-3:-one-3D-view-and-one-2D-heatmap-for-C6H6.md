@@ -39,4 +39,4 @@ after loading the setup file, you should see
 * Selecting points on the Heatmap, and see the corresponding points in the 3D view
 
 
-* Adding new 2D plots on the fly
+* Adding new 2D plots on the fly (simply press "+" on the keyboard)
