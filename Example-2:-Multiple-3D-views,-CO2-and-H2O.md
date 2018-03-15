@@ -42,3 +42,7 @@ The only difference in the setup file is that there are multiple objects in the 
 ## View
 after loading the setup file, you should see
 ![](https://github.com/ray38/electron_visualization/blob/devel-0.2/screenshots/example_2_1.JPG)
+
+
+## Things you could try
+* Fullscreen the active view, by clicking the fullscreen botton, or simply press 'f'
