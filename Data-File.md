@@ -20,5 +20,5 @@ x,y,z,rho,gamma,epxc,ad0p2,deriv1,deriv2
 
 where x,y,z are the coordinates, rho is electronic density (which is the density column mentioned above), epxc is energy density, deriv1, deriv2 are the 1st and 2nd derivative, and ad0p2 is a redundant descriptor.
 
-* **Please make sure the file is correct without missing entries, ** 
+* **Please make sure the file is correct without missing entries**, 
 corrupted data file could cause lots of problems
