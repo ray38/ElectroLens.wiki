@@ -1,20 +1,22 @@
 ## Data
 
-*All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
+* All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
 
 clone the repo anywhere, just make sure you are loading the correct file
 
-Again we are using Benzene as the sample system. The data file is: "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv"
+Again we are using Benzene as the sample system. The data file is: "[PATH TO EXAMPLE]/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv"
 
 ## View Setup File
 For view setup, the only difference between the setup file of this example than that of example 1 is that we are adding a `2DHeatmap` entry to the `views` list, as shown below:
+
+* Please make sure you add the path to the example folder to "dataFilename"
 ```
 {
 	"views": [
 		{
 			"viewType": "3DView",
 			"moleculeName": "C6H6",
-			"dataFilename": "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
+			"dataFilename": "[PATH TO EXAMPLE]/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
 			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
 			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
 		},
