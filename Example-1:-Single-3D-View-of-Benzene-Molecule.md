@@ -4,7 +4,7 @@
 
 clone the repo anywhere, just make sure you are loading the correct file.
 
-the sample data is "<PATH TO EXAMPLE>/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv", which has the following format:
+the sample data is "[PATH TO EXAMPLE]/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv", which has the following format:
 ```
 x,y,z,rho,gamma,epxc,ad0p2,deriv1,deriv2
 -5.0,-5.0,-5.0,4.103e-06,0.0,-2.07e-07,1.72e-07,1.72e-07,1.72e-07
