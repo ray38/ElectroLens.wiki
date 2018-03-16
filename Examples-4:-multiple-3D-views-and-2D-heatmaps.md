@@ -1,4 +1,10 @@
 ## Data
+
+*All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
+
+clone the repo anywhere, just make sure you are loading the correct file
+
+
 As in example 2, we are using CO2 and H2O as the sample systems.
 
 The data files are "Examples/data/CO2_B3LYP_0_0_0_all_descriptors.csv" and "Examples/data/H2O_B3LYP_0_0_0_all_descriptors.csv"
