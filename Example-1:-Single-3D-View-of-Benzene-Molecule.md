@@ -18,7 +18,7 @@ it's a 10A * 10A * 10A system with 0.1A grid spacing in each dimension. Therefor
 Note that x, y, z and a density column are essential for a data file
 
 ## View Setup File 
-The view setup file is "<PATH TO EXAMPLE>/Examples/view_setup_C6H6.json"
+The view setup file is "[PATH TO EXAMPLE]/Examples/view_setup_C6H6.json"
 the setup is basically an object with two keys, "view" and "plotSetup": 
 
 * Please make sure you add the path to the example folder to "dataFilename"
@@ -29,7 +29,7 @@ the setup is basically an object with two keys, "view" and "plotSetup":
 		{
 			"viewType": "3DView",
 			"moleculeName": "C6H6",
-			"dataFilename": "<PATH TO EXAMPLE>/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
+			"dataFilename": "[PATH TO EXAMPLE]/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
 			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
 			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
 		}
