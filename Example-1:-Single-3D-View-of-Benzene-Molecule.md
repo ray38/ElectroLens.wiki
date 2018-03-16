@@ -21,7 +21,7 @@ Note that x, y, z and a density column are essential for a data file
 The view setup file is "<PATH TO EXAMPLE>/Examples/view_setup_C6H6.json"
 the setup is basically an object with two keys, "view" and "plotSetup": 
 
-*Please make sure you add the path to the example folder to "dataFilename"
+* Please make sure you add the path to the example folder to "dataFilename"
 
 ```
 {
