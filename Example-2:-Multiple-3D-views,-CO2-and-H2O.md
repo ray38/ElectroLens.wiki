@@ -33,7 +33,7 @@ The only difference in the setup file is that there are multiple objects in the 
 		{
 			"viewType": "3DView",
 			"moleculeName": "H2O",
-			"dataFilename": "Examples/data/H2O_B3LYP_0_0_0_all_descriptors.csv",
+			"dataFilename": "[PATH TO EXAMPLE]/Examples/data/H2O_B3LYP_0_0_0_all_descriptors.csv",
 			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
 			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
 		}
