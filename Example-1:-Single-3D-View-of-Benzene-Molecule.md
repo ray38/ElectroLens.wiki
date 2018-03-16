@@ -1,4 +1,9 @@
 ## Data
+
+*All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
+
+clone the repo anywhere, just make sure you are loading the correct file
+
 the sample data is "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv", which has the following format:
 ```
 x,y,z,rho,gamma,epxc,ad0p2,deriv1,deriv2
