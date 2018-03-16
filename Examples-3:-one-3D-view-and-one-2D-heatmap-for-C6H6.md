@@ -1,4 +1,9 @@
 ## Data
+
+*All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
+
+clone the repo anywhere, just make sure you are loading the correct file
+
 Again we are using Benzene as the sample system. The data file is: "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv"
 
 ## View Setup File
