@@ -2,9 +2,9 @@
 
 *All the example data and example test files are [here](https://github.com/ray38/ElectroLens-Examples)
 
-clone the repo anywhere, just make sure you are loading the correct file
+clone the repo anywhere, just make sure you are loading the correct file.
 
-the sample data is "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv", which has the following format:
+the sample data is "<PATH TO EXAMPLE>/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv", which has the following format:
 ```
 x,y,z,rho,gamma,epxc,ad0p2,deriv1,deriv2
 -5.0,-5.0,-5.0,4.103e-06,0.0,-2.07e-07,1.72e-07,1.72e-07,1.72e-07
@@ -18,15 +18,18 @@ it's a 10A * 10A * 10A system with 0.1A grid spacing in each dimension. Therefor
 Note that x, y, z and a density column are essential for a data file
 
 ## View Setup File 
-The view setup file is "Examples/view_setup_C6H6.json"
+The view setup file is "<PATH TO EXAMPLE>/Examples/view_setup_C6H6.json"
 the setup is basically an object with two keys, "view" and "plotSetup": 
+
+*Please make sure you add the path to the example folder to "dataFilename"
+
 ```
 {
 	"views": [
 		{
 			"viewType": "3DView",
 			"moleculeName": "C6H6",
-			"dataFilename": "Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
+			"dataFilename": "<PATH TO EXAMPLE>/Examples/data/C6H6_B3LYP_0_0_0_all_descriptors.csv",
 			"gridSpacing": {"x":0.1,"y":0.1,"z":0.1},
 			"systemDimension": {"x":[-5,4.9],"y":[-5,4.9],"z":[-5,4.9]}
 		}
